@@ -4,7 +4,7 @@
 **Target:** Do Not Research, Open Call 2027. Deadline Friday, Jan 15, 2027.
 **Sibling:** Wobble #23, "I Wrote This With AI. What Does That Tell You?" (Drafts/08-Wrote This With AI). #23 argues. This one shows. Schulman, Shannon and Peirce stay in #23.
 
-## Status: picked up again Dec 16, 2026
+## Status: in progress; last session Dec 18, 2026
 
 Set aside Dec 14 at 11:05 a.m.; resumed Dec 16 at 7:04 a.m. Nothing is drafted. The plan is **Flow v3**, at the bottom of this file.
 
@@ -19,7 +19,9 @@ Set aside Dec 14 at 11:05 a.m.; resumed Dec 16 at 7:04 a.m. Nothing is drafted. 
 7. **Check DNR's portal** for any rule on AI-assisted work.
 8. Then draft. Deadline is Friday, Jan 15, 2027, and DNR takes no edits after submission.
 
-### Settled so far
+### In the ballpark (relabeled Dec 18; was "Settled so far")
+
+*Jonathan, Dec 18: not pushing back is not wholesale acceptance. These are close enough to steer by, and the differences get sorted in revision.*
 
 - Main point: we judged before we described; be curious first. (Jonathan)
 - The five uses are the unpacking of "use," each with a pre-AI twin. (Claude's framing; Jonathan: "That's good.")
@@ -379,3 +381,53 @@ Dropped or shrunk since v2: the five uses become one paragraph; the first-draft 
 - If the essay mentions an author shamed over a novel, name a real case and verify it, or keep it general.
 - **Reminder Jonathan asked for (Dec 16, 10:11 a.m.):** return to how much of his agreement with Claude's inputs is deferred disagreement.
 - Repository: https://github.com/jrm0/i-used-ai-to-write-this. The working copy is `~/Projects/i-used-ai-to-write-this` as of Dec 16, 10:11 a.m. The Dropbox folder is stale from then on.
+
+---
+
+# Dec 18
+
+Jonathan's message of 7:02 a.m. and Claude's reply are in `chat/2026-12-18.md`.
+
+## A rule for reading these notes (Jonathan)
+
+When he hasn't pushed back, that is not wholesale acceptance. At this stage he is steering toward the right terrain, and a point that is close enough stands for now. The differences get sorted in editing and revision.
+
+So every "accepted" and "settled" above means **in the ballpark**. That includes the three seams. None has been examined line by line.
+
+## Jonathan's positions
+
+- The page's point: from inside, good and bad writing differ by whose ends he labors toward. That difference always existed.
+- His question: is that the difference that matters to a reader?
+- As a reader he wants a conversation with someone who thought long about the thing and needed to say it. His example is Rappaport, who wrote his last book knowing he was dying.
+- Two counterfactuals. If Rappaport had used AI for parts, he might worry those parts weren't thought through, and might not discount the book. If a book written for tenure or the market turned out to be AI-written, he would find it easy to dismiss.
+- Judging a writer's ends is useful and fraught: we know actions, not ends.
+- The labor of writing was a costly signal and is now murky.
+- Visible signs of AI suggest the author didn't make the effort to keep the piece true to their aim.
+- "Writing with AI is the wrong signal for this assessment."
+- Time and class: he writes from 6 to 7 a.m., his only free hour. He is wary of "a purity test that might also be a class test in disguise," and unsure about going there because of the slop.
+- A purity signal sets up a cat-and-mouse game (half-thought).
+
+## Claude's reflections
+
+1. **AI use has no independent weight in his own test.** It amplifies the judgment of ends he already held.
+2. **Correction to the third seam.** Effort plays two parts: a signal of need, and the thinking itself. The machine always clouds the signal. It removes the thinking only sometimes, and a reader can't tell when.
+3. **Use and tells are different signals.** Unrevised output is fair evidence that nobody revised. Use is not. The cost has moved from making sentences to owning them.
+4. **Rappaport's argument may be the frame:** cheap words, and trust anchored in acts that can't be faked (indexical signs, after Peirce). From Claude's memory.
+5. **Cat and mouse is Goodhart's law.** A ban on use punishes disclosure and passes concealment. Disclosure becomes the costly signal, and his fear is the cost.
+6. **Class in one sentence:** if effort is the proof, proof is rationed by free time. Use the 6-to-7 hour. Skip "democratizing."
+7. **First draft:** Claude recommends Jonathan writes it, because revision is where deferred differences surface. Claude offered a skeleton for `essay.md` made only of Jonathan's own sentences.
+
+## Changes to Flow v3
+
+- **Beat 2:** the Rappaport test. A reader wants the need and the thinking-through.
+- **Beat 5:** effort as signal and as substance. Use against tells. Goodhart. Disclosure as the cost. One sentence on the hour.
+
+## To verify before print
+
+- Roy Rappaport, *Ritual and Religion in the Making of Humanity* (Jonathan's message shortens the title): the title, the date, the circumstances of its writing, and Claude's summary of its argument.
+- Tillie Olsen, *Silences*.
+
+## Open
+
+- Jonathan's answer on the skeleton, and who writes the first draft.
+- Earlier items still open: where prompt 3 ends; his prediction; the cold runs; transcript check; phone originals; DNR's portal on AI.
