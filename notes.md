@@ -431,3 +431,16 @@ So every "accepted" and "settled" above means **in the ballpark**. That includes
 
 - Jonathan's answer on the skeleton, and who writes the first draft.
 - Earlier items still open: where prompt 3 ends; his prediction; the cold runs; transcript check; phone originals; DNR's portal on AI.
+
+## Dec 18, second sitting (8:53 a.m.)
+
+- **Jonathan writes the first draft.** `essay.md` now holds an outline for it: Claude's central point for each of the six beats, and Jonathan's own sentences sorted under them (checked by script against the chat files and transcript).
+- **Rappaport is central to the argument** (Jonathan). He gets one paragraph, in beat 5, so the essay does not become a book report.
+- **Jonathan's working model of an LLM:** a representation of the symbolic layer that language gives us shared access to (he cites Daniel Dor's *The Instruction of Imagination*). Parked as a likely second essay.
+- **Olsen:** more than this essay can carry, probably. Claude's summary and its sources are in `chat/2026-12-18.md`. Claude's links to this essay: interruption destroys continuity and the trail holds it; her cure was time, which a tool can become an excuse to withhold; the machine learned only from what got written.
+- **Jonathan, on what comes next:** "the work is going to be the work that writing has always mostly been: deleting."
+
+### Open
+
+- The draft.
+- Still open from before: where prompt 3 ends; his prediction; the cold runs; transcript check; phone originals; DNR's portal on AI; Rappaport and Olsen to verify before print.
