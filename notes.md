@@ -4,7 +4,7 @@
 **Target:** Do Not Research, Open Call 2027. Deadline Friday, Jan 15, 2027.
 **Sibling:** Wobble #23, "I Wrote This With AI. What Does That Tell You?" (Drafts/08-Wrote This With AI). #23 argues. This one shows. Schulman, Shannon and Peirce stay in #23.
 
-## Status: in progress; last session Dec 18, 2026
+## Status: first draft written; last session Dec 29, 2026
 
 Set aside Dec 14 at 11:05 a.m.; resumed Dec 16 at 7:04 a.m. Nothing is drafted. The plan is **Flow v3**, at the bottom of this file.
 
@@ -444,3 +444,18 @@ So every "accepted" and "settled" above means **in the ballpark**. That includes
 
 - The draft.
 - Still open from before: where prompt 3 ends; his prediction; the cold runs; transcript check; phone originals; DNR's portal on AI; Rappaport and Olsen to verify before print.
+
+---
+
+# Dec 29
+
+- **Jonathan wrote the first draft:** `essay_v2.md`, dated Dec 29. It keeps the six section headings from the outline and some of its scaffolding. `essay.md` is still the outline.
+- **His aim for it:** bring the reader into reflection on how we judge a piece of writing. Raise the question; don't answer it. He wants it trimmed and focused, pulled back from the declarative and the soapbox, and wants the Rappaport paragraphs kept from becoming a research report.
+- **Claude's high-level feedback** is in `chat/2026-12-29.md`. In brief: the verdict arrives three times; two vocabularies compete (ends and effort against the symbolic and the material); the two Rappaport counterfactuals are unused; the exhibits are missing; the wish is told twice; 25 questions. Claude also noted that the essay has mixed ends of its own.
+- **Dec 21:** Jonathan had opened the stale Dropbox copy. Claude left a pointer file there.
+
+### Open
+
+- Section-by-section pass, and add-backs.
+- The cold runs are still not made, and where prompt 3 ends is still undecided.
+- Earlier items: transcript check; phone originals; DNR's portal on AI; Rappaport and Olsen to verify.
