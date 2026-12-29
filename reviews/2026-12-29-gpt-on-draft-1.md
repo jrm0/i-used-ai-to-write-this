@@ -4,11 +4,28 @@
 
 **Missing from this record, for Jonathan to add:**
 - Which GPT model it was.
-- The message he sent to GPT. The response refers to things he told it (a concern about adopting the language of labor for the venue's sake) that are not otherwise in this repository.
+- ~~The message he sent to GPT.~~ Added Dec 29 at 1:40 p.m.; see below.
 
 **Not checked.** The two Do Not Research pieces it names and its account of Rappaport have not been verified by Jonathan or Claude.
 
-*This header was written by Claude. Everything below the line is GPT's.*
+## Jonathan's message to GPT
+
+*Supplied by Jonathan on Dec 29 at 1:40 p.m., word for word. One thing is left out: he pasted the opening of Do Not Research's "Open Call 2027" email after his first sentence, through its paragraph on the submission portal. The draft was attached.*
+
+> Hi GPT,
+>
+> I'm working on a piece for Do Not Research's call.
+>
+> *[The opening of the Open Call 2027 email was pasted here. Not reproduced.]*
+>
+> My current draft of the essay is attached. And my plan is to present it alongside my git repo that tracks everything from my initial brainstorm to the final essay so that I can record how using AI changed the piece:
+> https://github.com/jrm0/i-used-ai-to-write-this
+>
+> I'm curious for your editorial impression of this and the draft itself.
+>
+> In particular I think there's a tension in the draft between describing hte process in the language of labor and ends or the disruption with our relationship to the symbolic order. I'm more interested in the latter, but I wonder if it's one idea too many and whether I'd benefit from sticking with and really unpacking the labor part. Part of my reason for drifting from the labor part is that I'm not sure it's the right lens for assessing this or if I've just taken that idea up because I think it'd appeal to the DNR crowd
+
+*The header and the note above were written by Claude. Everything below the line is GPT's.*
 
 ---
 

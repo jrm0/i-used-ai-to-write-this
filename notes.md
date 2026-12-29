@@ -505,3 +505,10 @@ So every "accepted" and "settled" above means **in the ballpark**. That includes
 - Claude's answer to "what would you take?": no change to the three movements; nine small amendments, appended to `outline_v3.md`. The main ones: lead the fold with three fragments; don't end it on Claude's reversal, since the outline is itself another fold; use run B's first-person sentence as the hinge; drop the inference from the four missing words; end on a question to the reader about this essay.
 - GPT and Claude both advise stopping the outlining. Next is v3, written by Jonathan.
 - Needed from Jonathan: his two messages to GPT, for `reviews/`.
+
+## Dec 29, fifth exchange (1:40 p.m.)
+
+- Jonathan agreed with the amendments "across the board" and supplied his two messages to GPT. They are now in `reviews/`.
+- What they show: his first message told GPT he was more interested in the symbolic question and suspected he had taken up labor for the venue's sake; GPT's review advised following that pull. "Conceptual art" was his phrase in the second message before it was GPT's.
+- Still missing: which GPT model.
+- **Next: Jonathan writes v3** from `outline_v3.md` and its amendments.

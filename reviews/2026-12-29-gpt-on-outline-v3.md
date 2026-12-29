@@ -4,11 +4,21 @@
 
 **Missing from this record, for Jonathan to add:**
 - Which GPT model it was.
-- The message he sent to GPT with the outline.
+- ~~The message he sent to GPT with the outline.~~ Added Dec 29 at 1:40 p.m.; see below.
 
 **What GPT says it could see.** The repository's README and the excerpts quoted in the outline. It says it could not open the prompt or image folders, so it did not read the full cold runs.
 
-*This header was written by Claude. Everything below the line is GPT's.*
+## Jonathan's message to GPT
+
+*Supplied by Jonathan on Dec 29 at 1:40 p.m., word for word. It followed GPT's first review in the same conversation. `outline_v3.md` was attached.*
+
+> Beautiful, I think that's a really helpful reflection on teh essay and points to the way to make this a piece of conceptual art rather than just a reflection on writing with AI.
+>
+> Here's where I've landed with Claude for v3. And the repo is up to date.
+>
+> I'm curious for your impression
+
+*The header and the note above were written by Claude. Everything below the line is GPT's.*
 
 ---
 
