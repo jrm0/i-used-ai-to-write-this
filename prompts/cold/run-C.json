@@ -1,0 +1,49 @@
+{
+  "run": "C",
+  "sent_at": "2026-12-29T12:17:13-05:00",
+  "model_requested": "claude-fable-5-2",
+  "model_reported": "claude-fable-5-2",
+  "prompt_file": "prompt-2.txt",
+  "prompt": "What's this nerd trying to say?",
+  "page_sent": "page-1_2026-12-11.jpg",
+  "system_prompt": null,
+  "max_tokens": 4000,
+  "response": {
+    "model": "claude-fable-5-2",
+    "id": "msg_011CiWPyBuMR4sCpcTZezqRA",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "Ha, the nerd has a decent point, actually. Here's the gist of page 1:\n\n**The gag:** The title is \"I Used AI to Write This,\" and it's handwritten in pen. The opening leans into that: how would you know either way, unless you were sitting there watching? Draw the line strictly enough and witnessing it is the *only* proof of \"use.\"\n\n**The main argument:**\n\n1. **We skipped the \"this is weird\" phase.** AI writing went from \"a thing\" straight to \"a thing that's good or bad,\" and nobody paused on how strange it is that it exists at all. Two years ago you could easily spot it. Now it's winning awards, \"to everyone's embarrassment.\" The writer's feelings are mixed, but they figure it's going to matter, so they'd best get to know it.\n\n2. **Sometimes it's \"f***ing incredible.\"** They braindump a half-formed thought, ask the AI to reflect it back, and the idea they were trying to say is just there, when writing it out alone would have taken a week.\n\n3. **Preemptive rebuttal to the purists.** You can say that doesn't count, or that the idea got distorted or \"pulled to the mean.\" The writer doesn't care. They've coalesced plenty of ideas the hard way and know what the right one feels like. This is the same thing, only faster, and the AI is also good at critiquing the idea and finding new angles on it.\n\n4. **But sometimes it feels stupid.** For example, slogging through an AI-generated report that doesn't mean much to them. That's labor they don't enjoy and that won't change much. But the bad part there is the experience of *laboring for someone else*, not the experience of AI.\n\n**In short:** AI is great as a thinking partner for your own ideas, and when it feels bad, the real culprit is often meaningless work, not the tool.\n\nThe page cuts off mid-thought, so there's presumably a page 2 where they land the plane. I'm curious whether they ever explain the handwriting."
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4762,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1491,
+      "output_tokens_details": {
+        "thinking_tokens": 857
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}
