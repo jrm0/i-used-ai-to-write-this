@@ -30,3 +30,12 @@ A cold run of the same prompt (new chat, no project, no memory, page only) would
 2. Added by the system: the sentence joining them, "the variable is whose work it is, not the tool."
 3. Where the system likely got it: Jonathan's own ecosystem-not-the-tool move, read from project notes.
 4. Added by Jonathan after seeing it: alienation from one's labor, and extended cognition "super-charged."
+
+## Correction, Dec 29, 2026 (Claude)
+
+This file says the warm reply's key sentence was likely built from Jonathan's project notes, and that a cold run might show how much the page carries by itself.
+
+The cold runs were made on Dec 29. Run D, which saw only the photo of page 1 and prompt 3, returned: "the variable isn't the tool but whether the idea is yours." Runs B and C reached the same point in other words.
+
+So the page is enough to produce that sentence. The project notes are not needed to explain it, and the guess in point 3 of "The seam, stated plainly" was probably wrong. The earlier text is left as written.
+

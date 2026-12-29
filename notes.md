@@ -472,3 +472,29 @@ So every "accepted" and "settled" above means **in the ballpark**. That includes
 
 - Cold runs: steps are in `chat/2026-12-29.md`. Before running: fix where prompt 3 ends, check the prompts against page 2, write and commit the prediction.
 - Then a revised outline around the three questions, and the section-by-section pass.
+
+## Dec 29, third exchange (12:52 p.m.)
+
+**Jonathan's decisions**
+- The tension is resolved in favor of our relation to the symbolic, without cutting labor.
+- The exchanges in which Claude held to labor while he pulled elsewhere go into the essay as short snippets.
+- Don't lean hard on labor as a reliable signal. The difficulty is something to surface and be curious about, with no need to come down on it.
+- Rappaport enlarges the question. He does not explain it.
+- The repository is transparency and a form of commitment, and no proof of sincerity. Examples from it go in the essay itself.
+- Structure and examples first; trim after.
+- GPT's loneliness thought is a separate essay, perhaps a thread within the LLM-as-symbolic-order piece.
+- The cold runs are a demonstration of forking paths. No predictions were logged, by his choice.
+
+**The cold runs** (made by Jonathan, 12:16 to 12:18 p.m.; `prompts/cold/`)
+- Runs B, C and D, and the warm reply, all reach "not the tool, but whose idea or work it is."
+- Claude's Dec 14 guess that the warm reply drew on project notes was probably wrong. Correction appended to `prompts/prompt-3-warm.md`.
+- None of the four cold responses contains the words trust, symbol, authentic or encounter.
+- Claude's prediction ("Prompt 1 will probably show the mean") was mostly wrong. Run A, with no page, is the generic one.
+- Prompt 3 was run with its full text, to the end of page 2.
+
+**`outline_v3.md`** holds the structure (three movements after the page), three exhibits with exact snippets, what to keep from v2, what to leave behind, and what to verify.
+
+### Next
+
+- Jonathan writes v3.
+- Still missing from `reviews/`: which GPT model, and his message to it.
