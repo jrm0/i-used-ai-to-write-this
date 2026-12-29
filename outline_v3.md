@@ -158,3 +158,37 @@ The repository as Jonathan described it on Dec 29: transparency into the process
 - The claim that the Turing test has been passed.
 - "Pangram" needs a clause saying what it is.
 - The names run D offers (Kleist, Gendlin, Chiang, Vara) if any are used.
+
+---
+
+# Amendments, Dec 29, 1:16 p.m.
+
+Jonathan gave this outline to GPT and asked Claude which of GPT's points to take (`reviews/2026-12-29-gpt-on-outline-v3.md`). The three movements stand. These changes sit inside them. Where an amendment conflicts with the text above, the amendment wins.
+
+1. **Exhibit 2 leads with three fragments.** Claude on Dec 14 (the labor paragraph "is the most DNR thing on the page and the thinnest. Give it room."), Claude on Dec 16 ("I have now folded your threads into one three times."), and Jonathan on Dec 18 on deferred disagreement. GPT's reading of them: the machine attends to something other than fidelity to the idea; the exchange leans toward unifying; and what Jonathan lets stand is not what he accepts. A concession left standing becomes part of what the next reply is built on.
+
+2. **Exhibit 2 does not end on "I was wrong."** It runs through Dec 29: Jonathan's message to GPT, GPT's reading, and the fact that this outline was arranged around GPT's three questions within the hour. That makes the outline another fold. Nobody in the exhibit is the hero, and the exhibit stays unresolved.
+
+3. **The hinge between Movements 1 and 2 is a sentence from run B:** "It's the feeling of finding the idea, which was mine before I typed a word of it." A machine wrote it, in Jonathan's first person, about owning an idea. Run B also said so: its last two paragraphs were "my extrapolation of where the argument seemed to be heading." GPT's questions for Jonathan: does knowing where the sentence came from change what it means to you? Does it describe your experience? Would you put it in the essay?
+   This replaces "Being duped is meeting a sign with nobody behind it," which settles what the essay wants to leave open.
+
+4. **Exhibit 1: strike the point about the four missing words.** An idea can be present without its later vocabulary. The convergence shows that the labor reading is available on the page. It does not show that labor was the page's center, or whose the later turn was.
+
+5. **The last question is put to the reader, about this essay.** For instance: do you trust this writer more now, and why? Jonathan to write it.
+
+6. **Exhibits carry little commentary.** Say what the exchange was like. Leave what it demonstrates to the reader.
+
+7. **The venue gets more than a sentence.** Jonathan's concern about fitting the piece to its publication belongs in the main text, since it bears on how the idea developed.
+
+8. **Two questions for Movement 3, both for Jonathan to answer or leave out.**
+   - The repository as a costly signal. He saved labor with the machine and then spent a good deal documenting it. Why? (GPT's suggestion.)
+   - Does keeping a public record change how he talks to the machine? Claude's note: it has written every reply since Dec 16 knowing the reply would be published.
+
+9. **Two cautions from GPT, kept.** Don't reduce Rappaport's project to sincerity or costly signaling. Treat "faithful conduit" as a description of an experience, since the record suggests fidelity and change are hard to tell apart.
+
+**Not taken:** GPT's table of four things a reader might want. Useful for thinking; more taxonomy than the essay can hold.
+
+**Stop here.** GPT and Claude both advise against developing the outline further. The next step is v3.
+
+**Needed from Jonathan:** his two messages to GPT, added to the files in `reviews/`.
+

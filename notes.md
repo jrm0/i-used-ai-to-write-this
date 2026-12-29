@@ -498,3 +498,10 @@ So every "accepted" and "settled" above means **in the ballpark**. That includes
 
 - Jonathan writes v3.
 - Still missing from `reviews/`: which GPT model, and his message to it.
+
+## Dec 29, fourth exchange (1:16 p.m.)
+
+- Jonathan called `outline_v3.md` a substantial improvement on the first draft and gave it to GPT. GPT's reading is in `reviews/2026-12-29-gpt-on-outline-v3.md`.
+- Claude's answer to "what would you take?": no change to the three movements; nine small amendments, appended to `outline_v3.md`. The main ones: lead the fold with three fragments; don't end it on Claude's reversal, since the outline is itself another fold; use run B's first-person sentence as the hinge; drop the inference from the four missing words; end on a question to the reader about this essay.
+- GPT and Claude both advise stopping the outlining. Next is v3, written by Jonathan.
+- Needed from Jonathan: his two messages to GPT, for `reviews/`.
