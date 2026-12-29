@@ -1,6 +1,6 @@
 # I Used AI to Write This
 
-An essay by Jonathan Morgan, written with Claude (Anthropic), and the record of how it was written.
+An essay by Jonathan Morgan, written with Claude (Anthropic), and the record of how it was written. A second model, GPT (OpenAI), reviewed the first draft; its response is in `reviews/`.
 
 *This README was written by Claude on Dec 16, 2026. Jonathan may revise it; the history will show if he does.*
 
@@ -13,6 +13,7 @@ An essay by Jonathan Morgan, written with Claude (Anthropic), and the record of 
 | `chat/` | The conversation between Jonathan and Claude, one file per day, word for word. |
 | `prompts/` | What the model returned when given the handwritten page: one reply written with the project's context, and "cold" runs with none. |
 | `notes.md` | Working notes: decisions, outlines, open questions. |
+| `reviews/` | Readings of the draft by other parties. So far: one by GPT (OpenAI), Dec 29, 2026. |
 
 ## How to read the history
 

@@ -459,3 +459,16 @@ So every "accepted" and "settled" above means **in the ballpark**. That includes
 - Section-by-section pass, and add-backs.
 - The cold runs are still not made, and where prompt 3 ends is still undecided.
 - Earlier items: transcript check; phone originals; DNR's portal on AI; Rappaport and Olsen to verify.
+
+## Dec 29, second exchange (12:06 p.m.)
+
+- **Jonathan's direction:** the pull toward how we relate to the symbolic is where his interest rests, as an existential psychologist, and he thinks it is the more honest expression of the idea. Labor and ends stay, as a crucial part of the inquiry. He says GPT's reading "gets very close to where I'd want to go."
+- **GPT reviewed draft 1.** Saved as `reviews/2026-12-29-gpt-on-draft-1.md`. Still missing: which model, and Jonathan's message to it.
+- **Claude reversed its morning advice.** It had said to keep the labor vocabulary and hold Rappaport to a paragraph. It now agrees labor should serve the symbolic question. The log shows Claude folding that thread into labor on Dec 14 and parking it on Dec 18, and tying labor to the venue in its first reply.
+- **Taken from GPT:** Rappaport's distinction between public acceptance and private belief (commitment against sincerity); the asymmetry between the writer's process and the reader's evidence; three senses of labor (thinking, economic relation, signal); three organizing questions.
+- **Claude's cautions:** GPT agreed with a pull Jonathan brought to it; it added more than it cut; "symbolic" needs a bridge from section 2 (the fear of being duped); the labor-or-symbolic story belongs in the essay as one episode; GPT's citations are unchecked.
+
+### Next
+
+- Cold runs: steps are in `chat/2026-12-29.md`. Before running: fix where prompt 3 ends, check the prompts against page 2, write and commit the prediction.
+- Then a revised outline around the three questions, and the section-by-section pass.
